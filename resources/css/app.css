@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Arabic RTL identity (design only, Breeze logic untouched) ===== */
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+.auth-bg { background: linear-gradient(135deg, #0f2a44 0%, #1b3f63 60%, #26507e 100%); }
+.auth-card { border-top-color: #c5a253; }
+.auth-logo { font-size: 52px; line-height: 1; }
+.auth-title { color: #fff; font-size: 28px; font-weight: 700; margin: 8px 0 0; }
+.auth-subtitle { color: #c5a253; letter-spacing: 2px; font-size: 13px; margin: 2px 0 0; }
+button[type=submit] { background: #0f2a44 !important; }
+button[type=submit]:hover { background: #1b3f63 !important; }
+input:focus { border-color: #c5a253 !important; --tw-ring-color: rgba(197,162,83,.35) !important; }
